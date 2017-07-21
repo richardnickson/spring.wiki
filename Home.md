@@ -87,3 +87,9 @@ http://www.openculture.com/smartyoutube
 https://katcr.co/new/search-torrents.php?search="blood+drive+1080p"&cat=0&lang=0
 https://katcr.co/new/torrents-details.php?id=139487
 https://katcr.co/new/search-torrents.php?search="hell+on+wheels+1080p"&cat=0&lang=0
+
+https://thepiratebay.org/search/1080p%20hevc/0/3/0
+
+https://thepiratebay.org/search/Boston+legal/0/5/0
+
+

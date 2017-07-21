@@ -93,3 +93,4 @@ https://thepiratebay.org/search/1080p%20hevc/0/3/0
 https://thepiratebay.org/search/Boston+legal/0/5/0
 
 
+https://thepiratebay.org/torrent/6151141/Hindu_Mantras_and_Prayers_(Classic_Collection)

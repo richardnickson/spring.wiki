@@ -64,3 +64,11 @@ Chicago code
 Bletchley Circle
 Big Bang Theory
 The Newsroom
+
+The Last Kingdom S02 Complete(!1,!2)
+Falling Skies Complete (S02 !(1-10), S03 !(1,2,3,5))
+Andromeda
+Hawaii Five O
+Awake
+Boston Legal
+The Killing
